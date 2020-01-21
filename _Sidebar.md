@@ -1,6 +1,6 @@
 <ul>
-  <li>[Home](https://github.com/sagaban/cuentas-justas/wiki)
-  <li>[Principal](https://github.com/sagaban/cuentas-justas/wiki/principal)
+  <li> [Home](https://github.com/sagaban/cuentas-justas/wiki)
+  <li> [Principal](https://github.com/sagaban/cuentas-justas/wiki/principal)
   <li>FrontEnd
     <ul>
       <li>Estructura</li>
